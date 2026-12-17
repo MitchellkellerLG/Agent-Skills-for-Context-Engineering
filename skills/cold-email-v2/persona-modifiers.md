@@ -98,7 +98,7 @@ Base copy:
 
 Most systems: start over from step 1. All that compute, wasted.
 
-Tensorlake has durable execution. Crash at step 47, resume at step 47.
+Acme Corp has durable execution. Crash at step 47, resume at step 47.
 
 Worth discussing, or not really?
 ```
@@ -109,7 +109,7 @@ With Technical Founder modifier:
 
 Most systems: start over from step 1. All that compute, wasted. Your competitors using managed infrastructure are shipping while you're debugging retry logic.
 
-Tensorlake has durable execution. Crash at step 47, resume at step 47. No Kubernetes. No platform team hire.
+Acme Corp has durable execution. Crash at step 47, resume at step 47. No Kubernetes. No platform team hire.
 
 Worth a conversation, or not really?
 ```
