@@ -45,6 +45,8 @@ Skills for writing, testing, and optimizing cold outbound email campaigns.
 | Skill | Description |
 |-------|-------------|
 | [cold-email-v2](skills/cold-email-v2/) | Complete cold email system: research-driven personalization, "poke the bear" openers, variable schemas, follow-up sequences, QA checklist, and scoring rubric |
+| [gtm-strategy-research](skills/gtm-strategy-research/) | Six-stage market, TAM, ICP, sourcing, keyword, and messaging research workflow |
+| [campaign-brief](skills/campaign-brief/) | Plan a focused outbound campaign angle or audience segment before copywriting |
 | [spintax-spam-check](skills/spintax-spam-check/) | Spintax processing with control message anchoring, spam trigger detection via EmailGuard API, self-annealing spam word database, and native grammar checking |
 
 ### Campaign Management Skills
